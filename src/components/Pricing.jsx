@@ -42,7 +42,7 @@ export default function Pricing() {
             ))}
           </ul>
 
-          <a href="https://wa.me/5500000000000?text=Quero%20o%20setup%20do%20SliveAds" target="_blank" rel="noopener noreferrer" className="mt-8 block w-full bg-green-500 hover:bg-green-600 text-white font-bold text-center px-8 py-4 rounded-xl text-lg transition shadow-lg shadow-green-500/20">
+          <a href="https://wa.me/5561994087889?text=Quero%20o%20setup%20do%20SliveAds" target="_blank" rel="noopener noreferrer" className="mt-8 block w-full bg-green-500 hover:bg-green-600 text-white font-bold text-center px-8 py-4 rounded-xl text-lg transition shadow-lg shadow-green-500/20">
             Quero começar agora
           </a>
         </div>

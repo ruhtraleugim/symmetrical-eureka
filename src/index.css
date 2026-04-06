@@ -8,7 +8,7 @@ html {
 
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  background-color: #f5f3ff;
+  background-color: #1f2937;
   color: #111827;
   background-image: radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.08) 0%, transparent 50%), radial-gradient(at 0% 100%, rgba(99, 102, 241, 0.06) 0%, transparent 50%);
 }
